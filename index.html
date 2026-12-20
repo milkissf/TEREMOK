@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111014">
+  <meta name="description" content="TEREMOK — барне меню та коктейлі. Завітайте до нас!">
+  <title>TEREMOK — меню</title>
+  <style>
+    :root { --bg:#111014; --panel:#1b191b; --gold:#d9b878; --muted:#c8c0b2; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:#f7f1e7; background:var(--bg); font-family:Georgia, 'Times New Roman', serif; }
+    .hero { min-height:72vh; display:grid; align-items:end; position:relative; isolation:isolate; padding:clamp(24px,6vw,72px); }
+    .hero::before { content:""; position:absolute; inset:0; z-index:-2; background:url('assets/interior.webp') center 48%/cover no-repeat; }
+    .hero::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.12) 75%); }
+    .brand { max-width:850px; }
+    .eyebrow { color:var(--gold); letter-spacing:.28em; text-transform:uppercase; font:600 12px Arial,sans-serif; }
+    h1 { font-size:clamp(54px,11vw,112px); letter-spacing:.12em; margin:12px 0; color:var(--gold); font-weight:500; }
+    .lead { color:#f4ead9; font-size:clamp(18px,3vw,25px); margin:0 0 26px; }
+    nav { display:flex; flex-wrap:wrap; gap:12px; }
+    nav a, .button { color:#17130d; background:var(--gold); text-decoration:none; padding:13px 19px; border-radius:2px; font:700 13px Arial,sans-serif; letter-spacing:.06em; }
+    main { width:min(1100px,92%); margin:auto; }
+    section { padding:64px 0; }
+    h2 { color:var(--gold); font-size:clamp(30px,5vw,44px); font-weight:500; margin:0 0 12px; }
+    .intro { color:var(--muted); line-height:1.65; margin:0 0 26px; }
+    .menu-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:24px; align-items:start; }
+    .menu-card { background:var(--panel); border:1px solid rgba(217,184,120,.35); padding:12px; }
+    .menu-card img { display:block; width:100%; height:auto; }
+    .menu-card p { color:var(--muted); font:13px Arial,sans-serif; margin:12px 4px 3px; }
+    .place-photo { width:100%; max-height:620px; object-fit:cover; border:1px solid rgba(217,184,120,.45); }
+    .footer { border-top:1px solid rgba(217,184,120,.35); padding:28px 4%; text-align:center; color:var(--muted); font:13px Arial,sans-serif; }
+    .footer strong { color:var(--gold); letter-spacing:.2em; }
+    @media (max-width:600px) { .hero { min-height:68vh; } section { padding:46px 0; } nav a { flex:1; text-align:center; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="brand">
+      <div class="eyebrow">Бар • затишок • гостинність</div>
+      <h1>TEREMOK</h1>
+      <p class="lead">Обирайте улюблені напої та насолоджуйтеся атмосферою.</p>
+      <nav aria-label="Навігація">
+        <a href="#menu">БАРНЕ МЕНЮ</a>
+        <a href="#cocktails">КОКТЕЙЛІ</a>
+        <a href="#about">НАШ ЗАКЛАД</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="menu">
+      <h2>Барне меню</h2>
+      <p class="intro">Перегляньте наше меню напоїв. Натисніть на зображення, щоб відкрити його у повному розмірі.</p>
+      <div class="menu-grid">
+        <a class="menu-card" href="assets/bar-menu.webp" target="_blank" rel="noopener" aria-label="Відкрити барне меню у повному розмірі">
+          <img src="assets/bar-menu.webp" alt="Барне меню TEREMOK з цінами">
+          <p>Натисніть, щоб збільшити</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="cocktails">
+      <h2>Коктейльна карта</h2>
+      <p class="intro">Відкрийте коктейльну карту та оберіть напій до настрою.</p>
+      <div class="menu-grid">
+        <a class="menu-card" href="assets/cocktail-menu.webp" target="_blank" rel="noopener" aria-label="Відкрити коктейльну карту у повному розмірі">
+          <img src="assets/cocktail-menu.webp" alt="Коктейльна карта TEREMOK">
+          <p>Натисніть, щоб збільшити</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>Атмосфера TEREMOK</h2>
+      <p class="intro">Будемо раді бачити вас у нашому закладі!</p>
+      <img class="place-photo" src="assets/interior.webp" alt="Інтер’єр бару TEREMOK">
+    </section>
+  </main>
+
+  <footer class="footer">
+    <strong>TEREMOK</strong>
+    <p>Дякуємо, що обираєте нас.</p>
+  </footer>
+</body>
+</html>
